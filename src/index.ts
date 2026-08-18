@@ -42,7 +42,7 @@ export function apply(ctx: HostContext, config: Config = {}): void {
 
   ctx.tools.register({
     name: 'kg_remember',
-    description: 'Persist a durable piece of knowledge for ALL future sessions.',
+    description: 'Persist a durable piece of knowledge for ALL future sessions — lessons, patterns, decisions, field notes, false positives.',
     parameters: {
       type: 'object',
       additionalProperties: false,
