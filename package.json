@@ -1,13 +1,22 @@
 {
   "name": "dsh-knowledge-graph",
-  "version": "0.0.1",
-  "description": "Durable knowledge graph for DeepSeek Harness agents.",
+  "version": "0.1.0",
+  "description": "Durable knowledge graph for DeepSeek Harness agents: remember lessons/patterns/decisions, FTS5 search across sessions. Zero dependencies (node:sqlite).",
   "type": "module",
   "repository": {
     "type": "git",
     "url": "https://github.com/fango19961106-dotcom/dsh-knowledge-graph"
   },
   "main": "./src/index.ts",
-  "engines": { "node": ">=22.5.0" },
-  "license": "MIT"
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./store": "./src/store.ts",
+    "./package.json": "./package.json"
+  },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "files": ["src", "cordis.patch.yml", "README.md"],
+  "keywords": ["dsh", "deepseek-harness", "dsh-plugin", "knowledge-graph", "memory", "agents"],
+  "license": "MIT",
+  "engines": { "node": ">=22.5.0" }
 }
